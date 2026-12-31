@@ -1,0 +1,5 @@
+import {
+  "yeazu/moonbit-data-clean" @lib,
+}
+
+pkgtype(kind: "executable")
